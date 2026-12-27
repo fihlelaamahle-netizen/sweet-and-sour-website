@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Now — Sweet & Sour 🍭</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Sweet <span>&</span> Sour 🍭</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Our Skewers</a></li>
+      <li><a href="contact.html" class="active">Order Now</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Order Now →</a>
+  </nav>
+
+  <div class="page-header">
+    <div class="badge">🍡 Place Your Order</div>
+    <h1>Sour to the Core, Sweet to the Finish</h1>
+    <p>Try the order form below. This is a demo, so nothing is sent.</p>
+  </div>
+
+  <section class="contact-main">
+
+    <!-- ORDER FORM -->
+    <div class="form-card">
+      <h2>Order Inquiry Form 📋</h2>
+      <p>Tell us what you need and we'll get back to you quickly.</p>
+
+      <form id="order-form">
+        <p><strong>Demo only:</strong> this form does not send your details.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Your Name *</label>
+            <input type="text" id="fname" required placeholder="e.g. Nomsa Dlamini" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" required placeholder="e.g. 072 000 0000" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="e.g. nomsa@gmail.com" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="event-date">Event / Delivery Date *</label>
+            <input type="date" id="event-date" required />
+          </div>
+          <div class="form-group">
+            <label for="quantity">Number of Skewers *</label>
+            <select id="quantity" required>
+              <option value="">Select quantity</option>
+              <option>1–5 skewers</option>
+              <option>6–12 skewers (Party Pack)</option>
+              <option>13–20 skewers</option>
+              <option>20+ skewers (Bulk / Event)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <fieldset><legend>Flavour Preference *</legend>
+          <div class="flavour-chips">
+            <button type="button" class="chip" aria-pressed="false">🍭 Classic Sweet</button>
+            <button type="button" class="chip" aria-pressed="false">😝 Sour Bombs</button>
+            <button type="button" class="chip" aria-pressed="false">🍡 Sweet & Sour Mix</button>
+            <button type="button" class="chip" aria-pressed="false">🌈 Rainbow</button>
+            <button type="button" class="chip" aria-pressed="false">✨ Unicorn</button>
+            <button type="button" class="chip" aria-pressed="false">🎁 Surprise Me!</button>
+          </div></fieldset>
+        </div>
+
+        <div class="form-group">
+          <label for="occasion">Occasion / Event Type</label>
+          <select id="occasion">
+            <option value="">Select occasion (optional)</option>
+            <option>🎂 Birthday Party</option>
+            <option>👶 Baby Shower</option>
+            <option>🏫 School Event</option>
+            <option>💼 Corporate Function</option>
+            <option>💍 Wedding / Engagement</option>
+            <option>🎓 Graduation</option>
+            <option>🛒 Personal / Treat Yourself</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Special Requests or Notes</label>
+          <textarea id="notes" placeholder="e.g. No sour apple please, or pink and gold colour theme for the packaging..."></textarea>
+        </div>
+
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button type="submit" class="submit-btn">🍡 Submit My Order Inquiry</button>
+        <p class="form-note">Demo only. No order is placed.</p>
+      </form>
+
+      <div class="success-msg" id="success-msg">
+        <div class="big">🎉</div>
+        <h3>Demo order complete</h3>
+        <p>This is a demo, so nothing was sent.</p>
+        <p style="margin-top:12px;font-size:0.82rem;">Can't wait? <a href="https://wa.me/27000000000" style="color:var(--pink);font-weight:600">Message us on WhatsApp</a></p>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <!-- WHATSAPP -->
+      <div class="wa-card">
+        <div class="wa-icon">💬</div>
+        <h3>Prefer to WhatsApp?</h3>
+        <p>Skip the form and message us directly. We're usually online Mon–Sat, 8am–6pm.</p>
+        <a href="https://wa.me/27000000000?text=Hi!%20I'd%20like%20to%20order%20some%20candy%20skewers%20🍭" class="wa-btn">Open WhatsApp Chat</a>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="info-card">
+        <h3>📍 Contact & Hours</h3>
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div><div class="label">Phone</div><div class="value">000 000 0000</div></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div><div class="label">Email</div><div class="value">hello@example.com</div></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div><div class="label">Based In</div><div class="value">Westville,Durban</div></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">⏰</div>
+          <div><div class="label">Hours</div><div class="value">Mon–Sat: 8am–6pm<br/>Sun: By appointment</div></div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📅</div>
+          <div><div class="label">Lead Time</div><div class="value">Order by Thu for Sat delivery</div></div>
+        </div>
+      </div>
+
+      <!-- DELIVERY ZONES -->
+      <div class="map-card">
+        <h3>🚚 Delivery Areas</h3>
+        <div class="map-visual">
+          <div class="map-icon">📍</div>
+          <p>We deliver across Durban and offer pickup from Westville.</p>
+        </div>
+        <div class="delivery-zones">
+          <span class="zone-tag">Westville</span>
+          <span class="zone-tag">Durban North</span>
+          <span class="zone-tag">South Beach</span>
+          <span class="zone-tag">Florida Road</span>
+          <span class="zone-tag">Berea</span>
+          <span class="zone-tag">+ More</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST BADGES -->
+  <section class="trust-bar">
+    <div class="trust-item"><span>✅</span> 100% Halal Certified</div>
+    <div class="trust-item"><span>🌿</span> Fresh on Order Day</div>
+    <div class="trust-item"><span>💬</span> Fast WhatsApp Response</div>
+    <div class="trust-item"><span>🔒</span> Secure Order Process</div>
+    <div class="trust-item"><span>⭐</span> 5-Star Rated</div>
+  </section>
+
+  <footer>
+    <div class="logo-wrap">
+      <a href="index.html" class="logo">Sweet <span style="color:var(--yellow)">&</span> Sour 🍭</a>
+      <p>Handcrafted candy skewers made fresh for every order.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Our Skewers</a></li>
+        <li><a href="contact.html">Order Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:0000000000">📞 000 000 0000</a></li>
+        <li><a href="mailto:hello@example.com">📧 hello@example.com</a></li>
+        <li><span style="color:#888;font-size:.85rem">📍 Westville, Durban</span></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">© 2025 Sweet & Sour Candy Skewers. Made with 🍭 in Durban.</div>
+
+  <script src="contact.js"></script>
+
+</body>
+</html>
